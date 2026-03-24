@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "output": "static"
+    },
+    "name": "chronos",
+    "slug": "chronos",
+    "icon": "./assets/watch.png"
+  }
+}
